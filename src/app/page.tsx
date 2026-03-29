@@ -66,7 +66,7 @@ export default function LandingPage() {
           href: "#cta",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg?_wi=1"
       imageAlt="Luxury home with premium roof"
     />
   </div>
@@ -82,19 +82,19 @@ export default function LandingPage() {
           id: "s1",
           title: "Roof Installation",
           description: "High-end shingles and materials installed for longevity.",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg?_wi=2",
         },
         {
           id: "s2",
           title: "Roof Repair",
           description: "Quick, efficient fixes to protect your home from leaks.",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg?_wi=3",
         },
         {
           id: "s3",
           title: "Inspection",
           description: "Detailed assessments to ensure your roof is in peak condition.",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-beautiful-roof-wooden-house_23-2149343706.jpg?_wi=4",
         },
       ]}
       title="Comprehensive Roofing Services"
@@ -126,7 +126,7 @@ export default function LandingPage() {
         {
           id: "t1",
           name: "John Doe",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-with-book-kitchen_23-2148294003.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-with-book-kitchen_23-2148294003.jpg?_wi=1",
         },
         {
           id: "t2",
@@ -146,7 +146,7 @@ export default function LandingPage() {
         {
           id: "t5",
           name: "David Wilson",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-with-book-kitchen_23-2148294003.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-with-book-kitchen_23-2148294003.jpg?_wi=2",
         },
       ]}
       cardTitle="What Our Clients Say"
